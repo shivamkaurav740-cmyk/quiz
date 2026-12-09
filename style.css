@@ -1,0 +1,390 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+.quiz-container {
+    width: 90%;
+    max-width: 650px;
+
+    text-align: center;
+}
+
+
+.quiz-container h1 {
+    color: white;
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+}
+
+
+.welcome {
+    color: white;
+
+    font-size: 18px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   START BOX
+========================= */
+
+.start-box {
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.25);
+
+    margin-bottom: 20px;
+}
+
+
+.start-box h2 {
+
+    font-size: 28px;
+
+    margin-bottom: 15px;
+
+    color: #222;
+}
+
+
+.start-box p {
+
+    margin-bottom: 20px;
+
+    color: #555;
+
+    font-size: 16px;
+}
+
+
+#player-name {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: 2px solid #dddddd;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    margin-bottom: 15px;
+
+    outline: none;
+}
+
+
+#player-name:focus {
+
+    border-color: #667eea;
+}
+
+
+#start-btn {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #667eea;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+#start-btn:hover {
+
+    background: #5568d9;
+}
+
+
+/* =========================
+   QUIZ BOX
+========================= */
+
+.quiz-box {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.25);
+
+    text-align: left;
+}
+
+
+#question-number {
+
+    color: #667eea;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+
+#question {
+
+    font-size: 24px;
+
+    margin-bottom: 25px;
+
+    color: #222;
+}
+
+
+/* =========================
+   OPTIONS
+========================= */
+
+.options {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+.option-btn {
+
+    width: 100%;
+
+    padding: 15px;
+
+    background: white;
+
+    border: 2px solid #dddddd;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.option-btn:hover:not(:disabled) {
+
+    background: #f0f0ff;
+
+    border-color: #667eea;
+}
+
+
+.option-btn:disabled {
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   NEXT BUTTON
+========================= */
+
+#next-btn {
+
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #667eea;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+#next-btn:hover:not(:disabled) {
+
+    background: #5568d9;
+}
+
+
+#next-btn:disabled {
+
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   RESULT BOX
+========================= */
+
+.result-box {
+
+    display: none;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+.result-box h2 {
+
+    font-size: 30px;
+
+    margin-bottom: 20px;
+}
+
+
+#player-result {
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    color: #667eea;
+
+    margin-bottom: 15px;
+}
+
+
+#final-score {
+
+    font-size: 50px;
+
+    margin: 15px 0;
+}
+
+
+#percentage,
+#grade {
+
+    font-size: 20px;
+
+    margin: 10px;
+}
+
+
+/* =========================
+   RESTART BUTTON
+========================= */
+
+#restart-btn {
+
+    margin-top: 20px;
+
+    padding: 14px 30px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #667eea;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+#restart-btn:hover {
+
+    background: #5568d9;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 500px) {
+
+    .quiz-container {
+
+        width: 92%;
+    }
+
+    .quiz-container h1 {
+
+        font-size: 32px;
+    }
+
+    #question {
+
+        font-size: 20px;
+    }
+
+    .quiz-box {
+
+        padding: 22px;
+    }
+
+    .result-box {
+
+        padding: 30px;
+    }
+
+}

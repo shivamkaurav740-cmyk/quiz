@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <h1>🎯 Quiz Game</h1>
+
+        <p class="welcome">Test Your Knowledge!</p>
+
+
+        <!-- Start Box -->
+        <div class="start-box" id="start-box">
+
+            <h2>Welcome to Quiz!</h2>
+
+            <p>Enter your name to start the quiz</p>
+
+            <input
+                type="text"
+                id="player-name"
+                placeholder="Enter your name"
+            >
+
+            <button id="start-btn">
+                Start Quiz →
+            </button>
+
+        </div>
+
+
+        <!-- Quiz Box -->
+        <div class="quiz-box" id="quiz-box">
+
+            <p id="question-number">
+                Question 1 / 10
+            </p>
+
+            <h2 id="question">
+                Question will appear here
+            </h2>
+
+            <div class="options">
+
+                <button class="option-btn"></button>
+
+                <button class="option-btn"></button>
+
+                <button class="option-btn"></button>
+
+                <button class="option-btn"></button>
+
+            </div>
+
+            <button id="next-btn">
+                Next →
+            </button>
+
+        </div>
+
+
+        <!-- Result Box -->
+        <div class="result-box" id="result-box">
+
+            <h2>🎉 Quiz Completed!</h2>
+
+            <p id="player-result">
+                Well Done!
+            </p>
+
+            <p>Your Score</p>
+
+            <h1 id="final-score">
+                0 / 10
+            </h1>
+
+            <p id="percentage">
+                Percentage: 0%
+            </p>
+
+            <p id="grade">
+                Grade: F
+            </p>
+
+            <button id="restart-btn">
+                Play Again
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
